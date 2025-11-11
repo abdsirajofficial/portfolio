@@ -1,0 +1,12 @@
+# Assets Folder
+
+Place your images, icons, and other assets here.
+
+## Recommended Assets:
+
+- `profile.jpg` - Your profile photo for the About section
+- `cv.pdf` - Your CV/Resume (place in /public folder)
+- Project images (if replacing emoji placeholders)
+- Gallery/moments photos
+- Favicon and logo files
+
